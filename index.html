@@ -1,14 +1,31 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Teaser Quiz</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div id="app">
+        <div id="start-screen">
+            <h1>Brain Teaser Quiz</h1>
+            <p>Test your wit with these tricky questions!</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+        <div id="quiz-screen" class="hidden">
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <div id="question-container"></div>
+            <button id="next-btn">Next</button>
+        </div>
+        <div id="result-screen" class="hidden">
+            <h1>Quiz Finished!</h1>
+            <p>Your score: <span id="score">0</span></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="main.js" type="module"></script>
 </body>
 </html>
